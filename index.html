@@ -4,7 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mercado Pago — typezeroytc.mp</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23009ee3'/%3E%3Cpath d='M16 33c4-7 11-11 16-11s12 4 16 11c-4 7-11 11-16 11s-12-4-16-11z' fill='none' stroke='%23ffffff' stroke-width='4'/%3E%3Ccircle cx='32' cy='33' r='4.5' fill='%23ffffff'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/x-icon" href="https://http2.mlstatic.com/frontend-assets/mp-web-navigation/ui-navigation/5.36.2/mercadopago/favicon.ico">
+  <link rel="shortcut icon" type="image/x-icon" href="https://http2.mlstatic.com/frontend-assets/mp-web-navigation/ui-navigation/5.36.2/mercadopago/favicon.ico">
+  <link rel="apple-touch-icon" href="https://http2.mlstatic.com/frontend-assets/mp-web-navigation/ui-navigation/5.36.2/mercadopago/favicon.ico">
   <style>
     * {
       box-sizing: border-box;
@@ -27,6 +29,19 @@
       text-align: center;
       max-width: 360px;
       width: 100%;
+    }
+    .logo-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0 auto 12px;
+      width: 64px;
+      height: 64px;
+    }
+    .logo-wrap img {
+      max-width: 64px;
+      max-height: 64px;
+      object-fit: contain;
     }
     .badge {
       display: inline-block;
@@ -89,6 +104,13 @@
 </head>
 <body>
   <main class="card">
+    <div class="logo-wrap" id="logoWrap">
+      <img
+        src="https://http2.mlstatic.com/frontend-assets/mp-web-navigation/ui-navigation/5.36.2/mercadopago/favicon.ico"
+        alt="Mercado Pago"
+        onerror="this.parentElement.innerHTML='<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 64 64&quot; width=&quot;56&quot; height=&quot;56&quot;><rect width=&quot;64&quot; height=&quot;64&quot; rx=&quot;16&quot; fill=&quot;%23009ee3&quot;/><ellipse cx=&quot;32&quot; cy=&quot;32&quot; rx=&quot;20&quot; ry=&quot;13&quot; fill=&quot;none&quot; stroke=&quot;%23ffffff&quot; stroke-width=&quot;4&quot;/><path d=&quot;M20 32c3.5-4.5 8-5.5 12-2.5 4-3 8.5-2 12 2.5&quot; fill=&quot;none&quot; stroke=&quot;%23ffffff&quot; stroke-width=&quot;3.5&quot; stroke-linecap=&quot;round&quot;/></svg>';"
+      >
+    </div>
     <span class="badge">Argentina · 0% comisión</span>
     <h1>Transferencia por Mercado Pago</h1>
     <p class="subtitle">TYPE-ZERØ</p>
