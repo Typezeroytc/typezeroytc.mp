@@ -4,9 +4,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mercado Pago — typezeroytc.mp</title>
+  <meta name="description" content="Apoyá a TYPE-ZERØ mediante transferencia directa por Mercado Pago usando el alias typezeroytc.mp (sin comisiones en Argentina).">
+  <meta name="theme-color" content="#009ee3">
+
+  <link rel="canonical" href="https://typezeroytc.github.io/typezeroytc.mp/">
   <link rel="icon" type="image/x-icon" href="https://http2.mlstatic.com/frontend-assets/mp-web-navigation/ui-navigation/5.36.2/mercadopago/favicon.ico">
   <link rel="shortcut icon" type="image/x-icon" href="https://http2.mlstatic.com/frontend-assets/mp-web-navigation/ui-navigation/5.36.2/mercadopago/favicon.ico">
   <link rel="apple-touch-icon" href="https://http2.mlstatic.com/frontend-assets/mp-web-navigation/ui-navigation/5.36.2/mercadopago/favicon.ico">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mercado Pago">
+  <meta property="og:title" content="Mercado Pago — typezeroytc.mp">
+  <meta property="og:description" content="Transferencia directa por alias en Argentina, sin comisiones.">
+  <meta property="og:url" content="https://typezeroytc.github.io/typezeroytc.mp/">
+  <meta property="og:image" content="https://http2.mlstatic.com/frontend-assets/mp-web-navigation/ui-navigation/5.36.2/mercadopago/favicon.ico">
+
   <style>
     * {
       box-sizing: border-box;
@@ -17,106 +29,170 @@
       place-items: center;
       min-height: 100vh;
       margin: 0;
-      padding: 16px;
-      background: #f5f5f5;
-      color: #222222;
+      padding: 20px;
+      background: linear-gradient(180deg, #e8f5fc 0%, #f4f6f8 55%, #eef1f4 100%);
+      color: #1f2933;
     }
     .card {
       background: #ffffff;
-      padding: 28px 24px;
-      border-radius: 14px;
-      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+      padding: 32px 26px 26px;
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(0, 62, 92, 0.1);
+      border: 1px solid #e1ebf2;
       text-align: center;
-      max-width: 360px;
+      max-width: 390px;
       width: 100%;
     }
-    .logo-wrap {
+    .brand {
       display: flex;
-      justify-content: center;
       align-items: center;
-      margin: 0 auto 12px;
-      width: 64px;
-      height: 64px;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 14px;
     }
-    .logo-wrap img {
-      max-width: 64px;
-      max-height: 64px;
+    .brand-icon {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .brand-icon img {
+      width: 48px;
+      height: 48px;
       object-fit: contain;
+      display: block;
+    }
+    .brand-name {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: #0077b3;
+      letter-spacing: -0.01em;
     }
     .badge {
       display: inline-block;
       font-size: 0.78rem;
       font-weight: 600;
-      color: #0077b3;
-      background: #e6f5fc;
-      padding: 4px 10px;
+      color: #006b42;
+      background: #e6f7ef;
+      border: 1px solid #bfead5;
+      padding: 4px 12px;
       border-radius: 999px;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
     h1 {
-      font-size: 1.25rem;
+      font-size: 1.3rem;
       margin: 0 0 6px;
-      color: #111111;
+      color: #111827;
     }
     .subtitle {
-      font-size: 0.9rem;
-      color: #555555;
-      margin: 0 0 16px;
+      font-size: 0.92rem;
+      color: #52606d;
+      margin: 0 0 18px;
+    }
+    .alias-label {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #52606d;
+      margin-bottom: 6px;
+    }
+    .alias-box {
+      background: #eef7fd;
+      border: 1.5px solid #b8dff7;
+      border-radius: 12px;
+      padding: 14px 12px;
+      margin-bottom: 14px;
     }
     .alias {
-      font-size: 1.25rem;
-      font-weight: 700;
+      font-size: 1.32rem;
+      font-weight: 800;
       letter-spacing: 0.01em;
-      background: #eef6ff;
-      border: 1px solid #cce6f8;
-      color: #0b3c5d;
-      padding: 13px 12px;
-      border-radius: 10px;
-      margin: 0 0 14px;
+      color: #0a3d62;
       user-select: all;
       word-break: break-all;
     }
-    button {
+    .btn-primary {
       background: #009ee3;
       color: #ffffff;
       border: 0;
-      padding: 12px 18px;
-      border-radius: 10px;
+      padding: 13px 18px;
+      border-radius: 12px;
       font-size: 1rem;
-      font-weight: 600;
+      font-weight: 700;
       cursor: pointer;
       width: 100%;
-      transition: background 0.15s ease;
+      transition: background 0.15s ease, transform 0.08s ease;
     }
-    button:hover {
+    .btn-primary:hover {
       background: #0088c6;
     }
-    button.copied {
+    .btn-primary:active {
+      transform: scale(0.99);
+    }
+    .btn-primary.copied {
       background: #00a650;
     }
-    .note {
-      font-size: 0.86rem;
-      color: #555555;
-      line-height: 1.45;
+    .steps {
+      text-align: left;
+      background: #f8fafc;
+      border: 1px solid #e6edf2;
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin: 16px 0 0;
+      font-size: 0.85rem;
+      color: #3e4c59;
+      line-height: 1.5;
+    }
+    .steps ol {
+      margin: 0;
+      padding-left: 18px;
+    }
+    .steps li + li {
+      margin-top: 4px;
+    }
+    .footer-note {
+      font-size: 0.8rem;
+      color: #616e7c;
       margin: 14px 0 0;
+      line-height: 1.4;
     }
   </style>
 </head>
 <body>
   <main class="card">
-    <div class="logo-wrap" id="logoWrap">
-      <img
-        src="https://http2.mlstatic.com/frontend-assets/mp-web-navigation/ui-navigation/5.36.2/mercadopago/favicon.ico"
-        alt="Mercado Pago"
-        onerror="this.parentElement.innerHTML='<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 64 64&quot; width=&quot;56&quot; height=&quot;56&quot;><rect width=&quot;64&quot; height=&quot;64&quot; rx=&quot;16&quot; fill=&quot;%23009ee3&quot;/><ellipse cx=&quot;32&quot; cy=&quot;32&quot; rx=&quot;20&quot; ry=&quot;13&quot; fill=&quot;none&quot; stroke=&quot;%23ffffff&quot; stroke-width=&quot;4&quot;/><path d=&quot;M20 32c3.5-4.5 8-5.5 12-2.5 4-3 8.5-2 12 2.5&quot; fill=&quot;none&quot; stroke=&quot;%23ffffff&quot; stroke-width=&quot;3.5&quot; stroke-linecap=&quot;round&quot;/></svg>';"
-      >
+    <div class="brand">
+      <div class="brand-icon">
+        <img
+          src="https://http2.mlstatic.com/frontend-assets/mp-web-navigation/ui-navigation/5.36.2/mercadopago/favicon.ico"
+          alt="Mercado Pago"
+        >
+      </div>
+      <span class="brand-name">Mercado Pago</span>
     </div>
+
     <span class="badge">Argentina · 0% comisión</span>
-    <h1>Transferencia por Mercado Pago</h1>
-    <p class="subtitle">TYPE-ZERØ</p>
-    <div class="alias" id="alias">typezeroytc.mp</div>
-    <button type="button" id="copyBtn">Copiar alias</button>
-    <p class="note">Pegalo en tu app de Mercado Pago o banco para transferir directo sin comisión.</p>
+    <h1>Transferencia por alias</h1>
+    <p class="subtitle">Apoyo voluntario para <strong>TYPE-ZERØ</strong></p>
+
+    <div class="alias-box">
+      <span class="alias-label">Alias para transferir</span>
+      <div class="alias" id="alias">typezeroytc.mp</div>
+    </div>
+
+    <button type="button" class="btn-primary" id="copyBtn">Copiar alias</button>
+
+    <div class="steps">
+      <ol>
+        <li>Tocá <strong>Copiar alias</strong>.</li>
+        <li>Abrí tu app de Mercado Pago, billetera virtual o home banking.</li>
+        <li>Elegí <strong>Transferir</strong> y pegá <strong>typezeroytc.mp</strong>.</li>
+      </ol>
+    </div>
+
+    <p class="footer-note">El envío se hace directo entre cuentas, sin pasar por links de pago ni comisiones.</p>
   </main>
 
   <script>
@@ -130,7 +206,7 @@
       setTimeout(() => {
         copyBtn.textContent = "Copiar alias";
         copyBtn.classList.remove("copied");
-      }, 2200);
+      }, 2400);
     }
 
     copyBtn.addEventListener("click", async () => {
